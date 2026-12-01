@@ -3,7 +3,7 @@ const express = require('express');
 const app = express();
 
 app.get('/', (req, res) => {
-    res.send('Hello, DevOps! My first project is running.');
+    res.send('Hello! My automated Jenkins CI/CD pipeline is working!');
 });
 
 app.listen(3000, () => {
